@@ -1,0 +1,51 @@
+ELPLAN - installerbar app (PWA), udgave 5
+
+NYT I UDGAVE 5
+Spotberegner: Menu > Spots. Skriv rummets laengde og antal spots. Halv afstand til vaeg, hel afstand imellem.
+  "Ekstra ind fra vaeggen" skubber alle spots ind, og afstanden imellem regnes om.
+
+NYT I UDGAVE 4
+Ledninger: bloede kurver i stedet for skarpe knaek (knappen "Skarpe hjoerner" giver ret linje igen).
+Grupper: vaelg gruppe 1-8 (eller skriv egen) foer du tegner, eller paa en valgt ledning. Hver gruppe har sin farve
+  og vises som G1, G2 osv. Materialelisten og tegnforklaringen viser meter pr. gruppe.
+Sektioner: tryk paa linjen mellem to punkter, eller brug "Sektion"-knapperne, og vaelg "Slet sektion".
+  Ledningen deles saa i to.
+Tekst: boks (ramme eller fyldt) i valgfri farve. Tryk "Faerdig" (eller retur) for at afslutte teksten.
+Roter tegning: knappen med pilen (top hoejre i tegnefladen) eller Fil > Roter tegning. 90 grader eller finjustering.
+  Symboler, ledninger og skala drejes med.
+
+INDHOLD
+index.html          selve appen
+symboler.js         ALLE indbyggede symboler (her retter du dem, se nedenfor)
+sw.js               gor, at appen virker uden net
+manifest.webmanifest, icons/    ikon og appnavn
+pdfjs/              PDF-laeser (bruges kun, nar du abner en PDF)
+
+OPDATERING PA GITHUB (ny udgave over den gamle)
+1. Pak zip-filen ud pa en computer.
+2. Gå til dit repository pa github.com > Add file > Upload files.
+3. Traek ALLE filer og mapperne icons og pdfjs ind. Tryk Commit changes.
+4. Pa telefonen: luk appen helt og abn den igen med net. Abn den evt. to gange, sa den nye udgave er hentet.
+   Hvis den gamle udgave bliver ved med at komme: slet ikonet og installer igen fra Safari.
+Dine projekter ligger i telefonen og forsvinder ikke ved opdatering.
+
+SADAN RETTER DU SYMBOLER
+Nem vej, uden at redigere filer:
+  Fil > Symboler > Tilfoj eget symbol fra billede. Vaelg et billede (PNG, JPG eller SVG) af symbolet,
+  skriv et navn og tryk Tilfoj. Under Alle symboler kan du ogsa skjule de indbyggede symboler, du ikke bruger.
+I filen:
+  Abn symboler.js i en teksteditor. Hvert symbol er en kort liste af streger og cirkler. Forklaringen staar
+  overst i filen. Ret, upload filen til GitHub, og skift VERSION i sw.js til et nyt navn (fx elplan-v6).
+
+PDF
+Fil > Ny fra billede eller PDF. Vaelg side, og skriv evt. malestok (fx 100 for 1:100), sa er tegningen
+malfast med det samme. Kontroller altid med Kalibrer, da en udskrift ikke altid er i fuld storrelse.
+
+PROJEKTER
+Tryk pa projektnavnet oeverst til venstre. Her kan du abne, omdobe, kopiere og slette projekter.
+Alt gemmes i telefonens browser-lager. Brug Fil > Gem projekt som fil som sikkerhedskopi.
+(Projektfiler indeholder ogsa dine egne symboler.)
+
+INSTALLATION FORSTE GANG
+iPhone (Safari): abn adressen, tryk pa del-ikonet, vaelg Fojt til hjemmeskaerm.
+Android (Chrome): menu > Installer app.
